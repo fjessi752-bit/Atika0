@@ -1,0 +1,1 @@
+ATIKA KHATUN - STUDENT PORTFOLIO\n\n1. Extract this ZIP file.\n2. Open the atika_khatun_website folder.\n3. Open index.html in a web browser.\n\nKeep index.html and atika-photo.jpg together.\nPrivacy: This profile contains personal information about a minor. Consider removing age and institution details before public publishing.\n
